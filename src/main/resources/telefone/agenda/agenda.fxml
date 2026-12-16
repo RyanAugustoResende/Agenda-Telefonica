@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="telefone.agenda.ContatosController" spacing="30">
+
+<!--    <VBox fx:id="containerFavoritos">-->
+
+<!--        <Label text="Favoritos"/>-->
+
+<!--        <ScrollPane fitToWidth="true">-->
+<!--            <content>-->
+<!--                <VBox fx:id="listaFavoritos"/>-->
+<!--            </content>-->
+<!--        </ScrollPane>-->
+
+<!--    </VBox>-->
+
+    <VBox>
+        <Label text="Todos os contatos"/>
+
+        <ScrollPane fitToWidth="true">
+            <VBox fx:id="listaContatos"/>
+        </ScrollPane>
+    </VBox>
+
+
+</VBox>
